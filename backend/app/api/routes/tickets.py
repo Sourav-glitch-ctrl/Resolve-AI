@@ -90,6 +90,32 @@ def _ensure_org_access(db: Session, org_id: int | None, user_id: int) -> str | N
     return membership.role
 
 
+def get_authorized_ticket_user(
+    ticket_id: int,
+    current_user: User = Depends(get_current_user),
+    db: Session = Depends(get_db),
+) -> User:
+    """Require ownership and current membership in the ticket's workspace."""
+    ticket = db.query(Ticket).filter(
+        Ticket.id == ticket_id,
+        Ticket.user_id == current_user.id
+    ).first()
+
+    if not ticket:
+        raise HTTPException(
+            status_code=404,
+            detail="Ticket not found."
+        )
+
+    _ensure_org_access(
+        db,
+        ticket.organization_id,
+        current_user.id
+    )
+
+    return current_user
+
+
 # Submit a new ticket (non-streaming)
 
 @router.post(
@@ -214,7 +240,7 @@ def get_tickets(
 )
 def get_ticket(
     ticket_id: int,
-    current_user: User = Depends(get_current_user),
+    current_user: User = Depends(get_authorized_ticket_user),
     db: Session = Depends(get_db)
 ):
     ticket = db.query(Ticket).filter(
@@ -240,7 +266,7 @@ def get_ticket(
 def update_ticket(
     ticket_id: int,
     data: TicketUpdate,
-    current_user: User = Depends(get_current_user),
+    current_user: User = Depends(get_authorized_ticket_user),
     db: Session = Depends(get_db)
 ):
     ticket = db.query(Ticket).filter(
@@ -273,7 +299,7 @@ def update_ticket(
 )
 def delete_ticket(
     ticket_id: int,
-    current_user: User = Depends(get_current_user),
+    current_user: User = Depends(get_authorized_ticket_user),
     db: Session = Depends(get_db),
     kb_service: KnowledgeBaseService = Depends(get_knowledge_service)
 ):
@@ -323,7 +349,7 @@ def delete_ticket(
 )
 def get_conversation(
     ticket_id: int,
-    current_user: User = Depends(get_current_user),
+    current_user: User = Depends(get_authorized_ticket_user),
     service: ConversationService = Depends(get_conversation_service)
 ):
     try:
@@ -344,7 +370,7 @@ def get_conversation(
 def get_attachment(
     ticket_id: int,
     attachment_id: int,
-    current_user: User = Depends(get_current_user),
+    current_user: User = Depends(get_authorized_ticket_user),
     db: Session = Depends(get_db)
 ):
     row = db.query(TicketAttachment).filter(
@@ -358,7 +384,7 @@ def get_attachment(
     return Response(
         content=bytes(row.data),
         media_type=row.mime_type,
-        headers={"Cache-Control": "private, max-age=86400"},
+        headers={"Cache-Control": "private, no-store"},
     )
 
 
@@ -371,7 +397,7 @@ def get_attachment(
 def send_followup(
     ticket_id: int,
     data: FollowUpRequest,
-    current_user: User = Depends(get_current_user),
+    current_user: User = Depends(get_authorized_ticket_user),
     service: ConversationService = Depends(get_conversation_service)
 ):
     images = _parse_images_or_400(data.images)
@@ -401,22 +427,10 @@ def send_followup(
 def stream_followup(
     ticket_id: int,
     data: FollowUpRequest,
-    current_user: User = Depends(get_current_user),
-    db: Session = Depends(get_db),
+    current_user: User = Depends(get_authorized_ticket_user),
     service: ConversationService = Depends(get_conversation_service)
 ):
     images = _parse_images_or_400(data.images)
-
-    # Verify ownership before starting SSE stream so 404 returns properly
-    ticket = db.query(Ticket).filter(
-        Ticket.id == ticket_id,
-        Ticket.user_id == current_user.id
-    ).first()
-    if not ticket:
-        raise HTTPException(
-            status_code=404,
-            detail="Conversation not found."
-        )
 
     user_id = current_user.id
     response_style = current_user.response_style
@@ -462,7 +476,7 @@ def stream_followup(
 def submit_feedback(
     ticket_id: int,
     data: FeedbackRequest,
-    current_user: User = Depends(get_current_user),
+    current_user: User = Depends(get_authorized_ticket_user),
     db: Session = Depends(get_db),
     kb_service: KnowledgeBaseService = Depends(get_knowledge_service)
 ):
@@ -602,7 +616,7 @@ def submit_feedback(
 )
 def get_ticket_feedback(
     ticket_id: int,
-    current_user: User = Depends(get_current_user),
+    current_user: User = Depends(get_authorized_ticket_user),
     db: Session = Depends(get_db),
     kb_service: KnowledgeBaseService = Depends(get_knowledge_service)
 ):
