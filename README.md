@@ -353,7 +353,7 @@ flowchart TD
     B --> C[Resolve Workspace and Permissions]
     C --> D[Generate 384-D Query Embedding]
     D --> E[Authorized pgvector Search]
-    E --> F[Retrieve Top 3 Matches]
+    E --> F[Retrieve Workspace-Specific Matches]
 
     F --> G{Relevant Verified Solution?}
 
@@ -907,7 +907,7 @@ are excluded from version control.
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/resolve-ai.git
+git clone https://github.com/Sourav-glitch-ctrl/Resolve-AI.git
 cd resolve-ai
 ```
 
@@ -1363,7 +1363,7 @@ consistent local execution and separates frontend and backend services.
 Interested in Artificial Intelligence, Generative AI, Machine Learning
 and Backend Engineering.
 
-- GitHub — [YOUR_USERNAME](https://github.com/Sourav-glitch-ctrl)
+- GitHub — [Sourav-gltich-ctrl](https://github.com/Sourav-glitch-ctrl)
 - LinkedIn — [Sourav Patra](https://www.linkedin.com/in/souravpatra07/)
 
 ---
