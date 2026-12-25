@@ -1,0 +1,111 @@
+# ==============================
+# Python
+# ==============================
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+*.egg-info/
+
+# ==============================
+# Virtual environments
+# ==============================
+.venv/
+.venv312/
+.venv_backup/
+venv/
+env/
+
+# ==============================
+# Environment variables
+# ==============================
+.env
+.env.*
+!.env.example
+!.env.docker.example
+
+# ==============================
+# Frontend
+# ==============================
+node_modules/
+dist/
+.vite/
+coverage/
+
+# ==============================
+# Generated datasets
+# ==============================
+data/raw/
+data/processed/
+
+# ==============================
+# Generated evaluation data
+# ==============================
+data/evaluation/*
+
+# Retain evaluation results
+!data/evaluation/evaluation_results.json
+!data/evaluation/detailed_results.csv
+!data/evaluation/reranker_evaluation.json
+
+# ==============================
+# Embeddings and model cache
+# ==============================
+*.npz
+*.npy
+*.pkl
+*.safetensors
+model_cache/
+.cache/
+
+# ==============================
+# Temporary dependencies
+# ==============================
+backend/requirements-current.txt
+
+# ==============================
+# User uploads and attachments
+# ==============================
+uploads/
+attachments/
+
+# ==============================
+# Logs and database backups
+# ==============================
+*.log
+*.sql
+*.dump
+*.backup
+*.sqlite3
+
+# ==============================
+# IDE and operating system
+# ==============================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ==============================
+# Temporary files
+# ==============================
+*.tmp
+*.bak
+*.zip
+
+# Authentication and credentials
+*.pem
+*.key
+*.p8
+*.p12
+*.pfx
+client_secret*.json
+credentials.json
+service-account*.json
+token.json
+
+# Private application data
+storage/
+private_uploads/
+backups/

@@ -1,0 +1,1856 @@
+{
+    "summary": {
+        "reranker_model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+        "candidate_k": 30,
+        "candidate_hit_rate_at_30": 1.0,
+        "semantic": {
+            "queries": 30,
+            "hits": 26,
+            "hit_rate_at_3": 0.8667,
+            "precision_at_3": 0.2889,
+            "recall_at_3": 0.8667,
+            "mrr_at_3": 0.8
+        },
+        "reranked": {
+            "queries": 30,
+            "hits": 20,
+            "hit_rate_at_3": 0.6667,
+            "precision_at_3": 0.2222,
+            "recall_at_3": 0.6667,
+            "mrr_at_3": 0.6111
+        },
+        "average_reranking_seconds": 5.51
+    },
+    "detailed_results": [
+        {
+            "query_issue": 351771,
+            "expected_issue": 351651,
+            "candidate_ids": [
+                351651,
+                348248,
+                347084,
+                346757,
+                347451,
+                347281,
+                346543,
+                346494,
+                347251,
+                346766,
+                347202,
+                347416,
+                347441,
+                346708,
+                346853,
+                346898,
+                346863,
+                347075,
+                347255,
+                347407,
+                346896,
+                346899,
+                347002,
+                347044,
+                346838,
+                346824,
+                347282,
+                346537,
+                346786,
+                346755
+            ],
+            "semantic_top_three": [
+                351651,
+                348248,
+                347084
+            ],
+            "reranked_top_three": [
+                351651,
+                348248,
+                347451
+            ],
+            "semantic_evaluation": {
+                "hit": 1,
+                "precision": 0.3333333333333333,
+                "recall": 1,
+                "reciprocal_rank": 1.0,
+                "rank": 1
+            },
+            "reranker_evaluation": {
+                "hit": 1,
+                "precision": 0.3333333333333333,
+                "recall": 1,
+                "reciprocal_rank": 1.0,
+                "rank": 1
+            },
+            "reranking_seconds": 12.001
+        },
+        {
+            "query_issue": 349884,
+            "expected_issue": 347897,
+            "candidate_ids": [
+                347897,
+                346954,
+                347137,
+                347051,
+                347485,
+                346979,
+                347000,
+                346590,
+                346579,
+                347337,
+                346518,
+                347044,
+                347274,
+                346686,
+                346710,
+                346976,
+                346834,
+                347049,
+                346627,
+                346669,
+                346584,
+                346969,
+                346483,
+                346773,
+                346735,
+                346743,
+                346547,
+                346861,
+                347071,
+                344044
+            ],
+            "semantic_top_three": [
+                347897,
+                346954,
+                347137
+            ],
+            "reranked_top_three": [
+                347137,
+                347897,
+                346584
+            ],
+            "semantic_evaluation": {
+                "hit": 1,
+                "precision": 0.3333333333333333,
+                "recall": 1,
+                "reciprocal_rank": 1.0,
+                "rank": 1
+            },
+            "reranker_evaluation": {
+                "hit": 1,
+                "precision": 0.3333333333333333,
+                "recall": 1,
+                "reciprocal_rank": 0.5,
+                "rank": 2
+            },
+            "reranking_seconds": 8.241
+        },
+        {
+            "query_issue": 348591,
+            "expected_issue": 345884,
+            "candidate_ids": [
+                345884,
+                346870,
+                346483,
+                340983,
+                346743,
+                346735,
+                346499,
+                347326,
+                347325,
+                346962,
+                347346,
+                346500,
+                347001,
+                346879,
+                347137,
+                346885,
+                347299,
+                346894,
+                346788,
+                347909,
+                346628,
+                347397,
+                347327,
+                346954,
+                339363,
+                347201,
+                346654,
+                346701,
+                347496,
+                346490
+            ],
+            "semantic_top_three": [
+                345884,
+                346870,
+                346483
+            ],
+            "reranked_top_three": [
+                345884,
+                346870,
+                346483
+            ],
+            "semantic_evaluation": {
+                "hit": 1,
+                "precision": 0.3333333333333333,
+                "recall": 1,
+                "reciprocal_rank": 1.0,
+                "rank": 1
+            },
+            "reranker_evaluation": {
+                "hit": 1,
+                "precision": 0.3333333333333333,
+                "recall": 1,
+                "reciprocal_rank": 1.0,
+                "rank": 1
+            },
+            "reranking_seconds": 7.819
+        },
+        {
+            "query_issue": 348480,
+            "expected_issue": 340983,
+            "candidate_ids": [
+                340983,
+                347018,
+                346902,
+                346942,
+                346765,
+                346829,
+                347082,
+                346530,
+                347509,
+                347185,
+                347397,
+                347403,
+                346540,
+                347299,
+                347049,
+                347333,
+                347431,
+                346885,
+                347346,
+                346743,
+                346500,
+                347057,
+                346954,
+                347351,
+                346880,
+                346966,
+                347004,
+                346513,
+                346539,
+                345884
+            ],
+            "semantic_top_three": [
+                340983,
+                347018,
+                346902
+            ],
+            "reranked_top_three": [
+                340983,
+                346530,
+                347351
+            ],
+            "semantic_evaluation": {
+                "hit": 1,
+                "precision": 0.3333333333333333,
+                "recall": 1,
+                "reciprocal_rank": 1.0,
+                "rank": 1
+            },
+            "reranker_evaluation": {
+                "hit": 1,
+                "precision": 0.3333333333333333,
+                "recall": 1,
+                "reciprocal_rank": 1.0,
+                "rank": 1
+            },
+            "reranking_seconds": 6.554
+        },
+        {
+            "query_issue": 348477,
+            "expected_issue": 309223,
+            "candidate_ids": [
+                347140,
+                309223,
+                346651,
+                347389,
+                347050,
+                346899,
+                339363,
+                347411,
+                347217,
+                346737,
+                347274,
+                347123,
+                346620,
+                347121,
+                347352,
+                347044,
+                347254,
+                346637,
+                347279,
+                347329,
+                347290,
+                346882,
+                346991,
+                346662,
+                347322,
+                347476,
+                347133,
+                347134,
+                346909,
+                347073
+            ],
+            "semantic_top_three": [
+                347140,
+                309223,
+                346651
+            ],
+            "reranked_top_three": [
+                309223,
+                346651,
+                347411
+            ],
+            "semantic_evaluation": {
+                "hit": 1,
+                "precision": 0.3333333333333333,
+                "recall": 1,
+                "reciprocal_rank": 0.5,
+                "rank": 2
+            },
+            "reranker_evaluation": {
+                "hit": 1,
+                "precision": 0.3333333333333333,
+                "recall": 1,
+                "reciprocal_rank": 1.0,
+                "rank": 1
+            },
+            "reranking_seconds": 7.084
+        },
+        {
+            "query_issue": 348450,
+            "expected_issue": 348261,
+            "candidate_ids": [
+                348248,
+                346832,
+                346757,
+                346899,
+                347237,
+                346755,
+                347131,
+                346901,
+                347897,
+                347202,
+                346838,
+                347420,
+                346824,
+                346543,
+                346863,
+                346853,
+                347451,
+                346537,
+                348261,
+                95493,
+                346909,
+                346722,
+                347281,
+                346793,
+                347447,
+                346896,
+                346916,
+                344044,
+                347026,
+                347084
+            ],
+            "semantic_top_three": [
+                348248,
+                346832,
+                346757
+            ],
+            "reranked_top_three": [
+                348248,
+                347447,
+                346863
+            ],
+            "semantic_evaluation": {
+                "hit": 0,
+                "precision": 0,
+                "recall": 0,
+                "reciprocal_rank": 0,
+                "rank": null
+            },
+            "reranker_evaluation": {
+                "hit": 0,
+                "precision": 0,
+                "recall": 0,
+                "reciprocal_rank": 0,
+                "rank": null
+            },
+            "reranking_seconds": 4.472
+        },
+        {
+            "query_issue": 348443,
+            "expected_issue": 348261,
+            "candidate_ids": [
+                348248,
+                348261,
+                346757,
+                347321,
+                346899,
+                347251,
+                347897,
+                346766,
+                346494,
+                347084,
+                347044,
+                346853,
+                347447,
+                347202,
+                346861,
+                346755,
+                346846,
+                347497,
+                346722,
+                346547,
+                346832,
+                347075,
+                347496,
+                346543,
+                346848,
+                347131,
+                347451,
+                346909,
+                347057,
+                346793
+            ],
+            "semantic_top_three": [
+                348248,
+                348261,
+                346757
+            ],
+            "reranked_top_three": [
+                348248,
+                348261,
+                347057
+            ],
+            "semantic_evaluation": {
+                "hit": 1,
+                "precision": 0.3333333333333333,
+                "recall": 1,
+                "reciprocal_rank": 0.5,
+                "rank": 2
+            },
+            "reranker_evaluation": {
+                "hit": 1,
+                "precision": 0.3333333333333333,
+                "recall": 1,
+                "reciprocal_rank": 0.5,
+                "rank": 2
+            },
+            "reranking_seconds": 18.974
+        },
+        {
+            "query_issue": 348414,
+            "expected_issue": 348261,
+            "candidate_ids": [
+                348248,
+                348261,
+                346899,
+                347251,
+                347897,
+                347447,
+                346832,
+                346757,
+                347282,
+                347451,
+                347084,
+                347420,
+                347131,
+                346503,
+                346916,
+                347044,
+                346747,
+                346537,
+                346838,
+                346848,
+                346863,
+                346901,
+                95493,
+                347202,
+                347196,
+                346755,
+                346976,
+                346866,
+                346543,
+                347286
+            ],
+            "semantic_top_three": [
+                348248,
+                348261,
+                346899
+            ],
+            "reranked_top_three": [
+                348248,
+                347897,
+                347131
+            ],
+            "semantic_evaluation": {
+                "hit": 1,
+                "precision": 0.3333333333333333,
+                "recall": 1,
+                "reciprocal_rank": 0.5,
+                "rank": 2
+            },
+            "reranker_evaluation": {
+                "hit": 0,
+                "precision": 0,
+                "recall": 0,
+                "reciprocal_rank": 0,
+                "rank": null
+            },
+            "reranking_seconds": 2.868
+        },
+        {
+            "query_issue": 348412,
+            "expected_issue": 341514,
+            "candidate_ids": [
+                341514,
+                347439,
+                347403,
+                340983,
+                346743,
+                347018,
+                346530,
+                346540,
+                347909,
+                335780,
+                346499,
+                347325,
+                347195,
+                347001,
+                346522,
+                346491,
+                346880,
+                346483,
+                346624,
+                346500,
+                346552,
+                345884,
+                346513,
+                346788,
+                346962,
+                346654,
+                347351,
+                347346,
+                346677,
+                346556
+            ],
+            "semantic_top_three": [
+                341514,
+                347439,
+                347403
+            ],
+            "reranked_top_three": [
+                341514,
+                347325,
+                346483
+            ],
+            "semantic_evaluation": {
+                "hit": 1,
+                "precision": 0.3333333333333333,
+                "recall": 1,
+                "reciprocal_rank": 1.0,
+                "rank": 1
+            },
+            "reranker_evaluation": {
+                "hit": 1,
+                "precision": 0.3333333333333333,
+                "recall": 1,
+                "reciprocal_rank": 1.0,
+                "rank": 1
+            },
+            "reranking_seconds": 2.945
+        },
+        {
+            "query_issue": 348403,
+            "expected_issue": 348261,
+            "candidate_ids": [
+                348248,
+                346757,
+                346755,
+                347237,
+                346786,
+                346896,
+                347282,
+                348261,
+                347281,
+                346901,
+                347416,
+                347084,
+                347897,
+                346832,
+                346543,
+                346511,
+                347447,
+                346537,
+                347202,
+                347451,
+                346916,
+                347251,
+                346824,
+                346863,
+                347420,
+                346708,
+                347421,
+                346820,
+                346909,
+                95493
+            ],
+            "semantic_top_three": [
+                348248,
+                346757,
+                346755
+            ],
+            "reranked_top_three": [
+                348248,
+                347897,
+                347416
+            ],
+            "semantic_evaluation": {
+                "hit": 0,
+                "precision": 0,
+                "recall": 0,
+                "reciprocal_rank": 0,
+                "rank": null
+            },
+            "reranker_evaluation": {
+                "hit": 0,
+                "precision": 0,
+                "recall": 0,
+                "reciprocal_rank": 0,
+                "rank": null
+            },
+            "reranking_seconds": 2.559
+        },
+        {
+            "query_issue": 348374,
+            "expected_issue": 348261,
+            "candidate_ids": [
+                347897,
+                348248,
+                346755,
+                346791,
+                347237,
+                347510,
+                346824,
+                348261,
+                347252,
+                346708,
+                347347,
+                346495,
+                347348,
+                346861,
+                347114,
+                347274,
+                346774,
+                344044,
+                346610,
+                347026,
+                346850,
+                346866,
+                346916,
+                95493,
+                346909,
+                346722,
+                346511,
+                347127,
+                346848,
+                346899
+            ],
+            "semantic_top_three": [
+                347897,
+                348248,
+                346755
+            ],
+            "reranked_top_three": [
+                347897,
+                346755,
+                95493
+            ],
+            "semantic_evaluation": {
+                "hit": 0,
+                "precision": 0,
+                "recall": 0,
+                "reciprocal_rank": 0,
+                "rank": null
+            },
+            "reranker_evaluation": {
+                "hit": 0,
+                "precision": 0,
+                "recall": 0,
+                "reciprocal_rank": 0,
+                "rank": null
+            },
+            "reranking_seconds": 2.065
+        },
+        {
+            "query_issue": 348359,
+            "expected_issue": 348248,
+            "candidate_ids": [
+                348248,
+                347897,
+                348261,
+                346916,
+                346901,
+                346773,
+                346911,
+                347473,
+                346585,
+                346861,
+                347237,
+                347290,
+                347420,
+                347026,
+                347251,
+                347096,
+                346755,
+                346722,
+                347298,
+                344044,
+                95493,
+                346924,
+                347274,
+                346824,
+                346747,
+                347164,
+                346792,
+                346976,
+                346834,
+                347412
+            ],
+            "semantic_top_three": [
+                348248,
+                347897,
+                348261
+            ],
+            "reranked_top_three": [
+                348248,
+                347897,
+                346901
+            ],
+            "semantic_evaluation": {
+                "hit": 1,
+                "precision": 0.3333333333333333,
+                "recall": 1,
+                "reciprocal_rank": 1.0,
+                "rank": 1
+            },
+            "reranker_evaluation": {
+                "hit": 1,
+                "precision": 0.3333333333333333,
+                "recall": 1,
+                "reciprocal_rank": 1.0,
+                "rank": 1
+            },
+            "reranking_seconds": 2.086
+        },
+        {
+            "query_issue": 348348,
+            "expected_issue": 348248,
+            "candidate_ids": [
+                348248,
+                348261,
+                347897,
+                347420,
+                346848,
+                346755,
+                346773,
+                347237,
+                347451,
+                347321,
+                346901,
+                347251,
+                346866,
+                95493,
+                346722,
+                346916,
+                346585,
+                346608,
+                346586,
+                347100,
+                347473,
+                347164,
+                346888,
+                347057,
+                347282,
+                347791,
+                347170,
+                347026,
+                346734,
+                347146
+            ],
+            "semantic_top_three": [
+                348248,
+                348261,
+                347897
+            ],
+            "reranked_top_three": [
+                347897,
+                347170,
+                348261
+            ],
+            "semantic_evaluation": {
+                "hit": 1,
+                "precision": 0.3333333333333333,
+                "recall": 1,
+                "reciprocal_rank": 1.0,
+                "rank": 1
+            },
+            "reranker_evaluation": {
+                "hit": 0,
+                "precision": 0,
+                "recall": 0,
+                "reciprocal_rank": 0,
+                "rank": null
+            },
+            "reranking_seconds": 3.915
+        },
+        {
+            "query_issue": 348339,
+            "expected_issue": 348248,
+            "candidate_ids": [
+                348248,
+                346899,
+                347237,
+                347897,
+                346838,
+                348261,
+                347084,
+                346832,
+                346757,
+                346537,
+                346901,
+                347451,
+                347420,
+                347131,
+                95493,
+                346755,
+                347251,
+                346863,
+                346824,
+                346916,
+                346543,
+                347282,
+                346555,
+                346722,
+                346793,
+                347407,
+                346976,
+                346773,
+                346708,
+                347202
+            ],
+            "semantic_top_three": [
+                348248,
+                346899,
+                347237
+            ],
+            "reranked_top_three": [
+                348248,
+                346755,
+                347407
+            ],
+            "semantic_evaluation": {
+                "hit": 1,
+                "precision": 0.3333333333333333,
+                "recall": 1,
+                "reciprocal_rank": 1.0,
+                "rank": 1
+            },
+            "reranker_evaluation": {
+                "hit": 1,
+                "precision": 0.3333333333333333,
+                "recall": 1,
+                "reciprocal_rank": 1.0,
+                "rank": 1
+            },
+            "reranking_seconds": 7.451
+        },
+        {
+            "query_issue": 348332,
+            "expected_issue": 348248,
+            "candidate_ids": [
+                348248,
+                348261,
+                347321,
+                347202,
+                347251,
+                347451,
+                346755,
+                346757,
+                347084,
+                346820,
+                347278,
+                346766,
+                347282,
+                346848,
+                347075,
+                346494,
+                346793,
+                346543,
+                346853,
+                347057,
+                347897,
+                346792,
+                346722,
+                346861,
+                346786,
+                347237,
+                347416,
+                347044,
+                346586,
+                346564
+            ],
+            "semantic_top_three": [
+                348248,
+                348261,
+                347321
+            ],
+            "reranked_top_three": [
+                348248,
+                346755,
+                347897
+            ],
+            "semantic_evaluation": {
+                "hit": 1,
+                "precision": 0.3333333333333333,
+                "recall": 1,
+                "reciprocal_rank": 1.0,
+                "rank": 1
+            },
+            "reranker_evaluation": {
+                "hit": 1,
+                "precision": 0.3333333333333333,
+                "recall": 1,
+                "reciprocal_rank": 1.0,
+                "rank": 1
+            },
+            "reranking_seconds": 6.953
+        },
+        {
+            "query_issue": 348323,
+            "expected_issue": 348248,
+            "candidate_ids": [
+                348248,
+                346755,
+                348261,
+                347278,
+                347237,
+                95493,
+                346722,
+                346747,
+                347251,
+                346899,
+                347897,
+                347202,
+                347321,
+                346793,
+                346567,
+                346757,
+                347084,
+                347075,
+                346792,
+                347100,
+                346824,
+                347451,
+                347282,
+                347281,
+                346586,
+                346494,
+                347420,
+                346853,
+                346773,
+                346820
+            ],
+            "semantic_top_three": [
+                348248,
+                346755,
+                348261
+            ],
+            "reranked_top_three": [
+                348248,
+                347897,
+                348261
+            ],
+            "semantic_evaluation": {
+                "hit": 1,
+                "precision": 0.3333333333333333,
+                "recall": 1,
+                "reciprocal_rank": 1.0,
+                "rank": 1
+            },
+            "reranker_evaluation": {
+                "hit": 1,
+                "precision": 0.3333333333333333,
+                "recall": 1,
+                "reciprocal_rank": 1.0,
+                "rank": 1
+            },
+            "reranking_seconds": 5.901
+        },
+        {
+            "query_issue": 348319,
+            "expected_issue": 330519,
+            "candidate_ids": [
+                330519,
+                347429,
+                347428,
+                346863,
+                346511,
+                346565,
+                346786,
+                347430,
+                346711,
+                346554,
+                347423,
+                347376,
+                346708,
+                346975,
+                347014,
+                346562,
+                347425,
+                346737,
+                347121,
+                347044,
+                347411,
+                346604,
+                346610,
+                347416,
+                346960,
+                347418,
+                347252,
+                346909,
+                346774,
+                347510
+            ],
+            "semantic_top_three": [
+                330519,
+                347429,
+                347428
+            ],
+            "reranked_top_three": [
+                330519,
+                347429,
+                347430
+            ],
+            "semantic_evaluation": {
+                "hit": 1,
+                "precision": 0.3333333333333333,
+                "recall": 1,
+                "reciprocal_rank": 1.0,
+                "rank": 1
+            },
+            "reranker_evaluation": {
+                "hit": 1,
+                "precision": 0.3333333333333333,
+                "recall": 1,
+                "reciprocal_rank": 1.0,
+                "rank": 1
+            },
+            "reranking_seconds": 2.193
+        },
+        {
+            "query_issue": 348318,
+            "expected_issue": 348248,
+            "candidate_ids": [
+                348248,
+                347416,
+                346901,
+                346708,
+                347251,
+                347282,
+                346863,
+                346866,
+                347252,
+                346537,
+                346909,
+                346848,
+                347897,
+                346511,
+                346757,
+                346786,
+                346610,
+                346916,
+                346832,
+                347271,
+                346824,
+                330519,
+                346711,
+                347407,
+                347447,
+                347131,
+                347429,
+                347426,
+                346585,
+                346791
+            ],
+            "semantic_top_three": [
+                348248,
+                347416,
+                346901
+            ],
+            "reranked_top_three": [
+                348248,
+                346909,
+                347407
+            ],
+            "semantic_evaluation": {
+                "hit": 1,
+                "precision": 0.3333333333333333,
+                "recall": 1,
+                "reciprocal_rank": 1.0,
+                "rank": 1
+            },
+            "reranker_evaluation": {
+                "hit": 1,
+                "precision": 0.3333333333333333,
+                "recall": 1,
+                "reciprocal_rank": 1.0,
+                "rank": 1
+            },
+            "reranking_seconds": 5.384
+        },
+        {
+            "query_issue": 348307,
+            "expected_issue": 348248,
+            "candidate_ids": [
+                348248,
+                348261,
+                347237,
+                346755,
+                347897,
+                347251,
+                346899,
+                346722,
+                347075,
+                95493,
+                346747,
+                346567,
+                347321,
+                347202,
+                347451,
+                347278,
+                346793,
+                347420,
+                346757,
+                346848,
+                347286,
+                347114,
+                346916,
+                346824,
+                346853,
+                347026,
+                346832,
+                346586,
+                346525,
+                346820
+            ],
+            "semantic_top_three": [
+                348248,
+                348261,
+                347237
+            ],
+            "reranked_top_three": [
+                348248,
+                347897,
+                346755
+            ],
+            "semantic_evaluation": {
+                "hit": 1,
+                "precision": 0.3333333333333333,
+                "recall": 1,
+                "reciprocal_rank": 1.0,
+                "rank": 1
+            },
+            "reranker_evaluation": {
+                "hit": 1,
+                "precision": 0.3333333333333333,
+                "recall": 1,
+                "reciprocal_rank": 1.0,
+                "rank": 1
+            },
+            "reranking_seconds": 6.834
+        },
+        {
+            "query_issue": 348138,
+            "expected_issue": 335780,
+            "candidate_ids": [
+                347049,
+                346490,
+                346530,
+                346788,
+                346500,
+                347791,
+                346878,
+                347397,
+                347403,
+                346989,
+                346513,
+                347018,
+                340983,
+                346962,
+                346540,
+                344044,
+                346693,
+                346701,
+                346898,
+                347317,
+                347351,
+                346897,
+                346628,
+                346663,
+                347427,
+                347496,
+                346942,
+                346552,
+                346829,
+                335780
+            ],
+            "semantic_top_three": [
+                347049,
+                346490,
+                346530
+            ],
+            "reranked_top_three": [
+                346500,
+                346490,
+                347049
+            ],
+            "semantic_evaluation": {
+                "hit": 0,
+                "precision": 0,
+                "recall": 0,
+                "reciprocal_rank": 0,
+                "rank": null
+            },
+            "reranker_evaluation": {
+                "hit": 0,
+                "precision": 0,
+                "recall": 0,
+                "reciprocal_rank": 0,
+                "rank": null
+            },
+            "reranking_seconds": 6.727
+        },
+        {
+            "query_issue": 348098,
+            "expected_issue": 95493,
+            "candidate_ids": [
+                95493,
+                347237,
+                346755,
+                347420,
+                346747,
+                347419,
+                347278,
+                346559,
+                347114,
+                346916,
+                346824,
+                346838,
+                347433,
+                347451,
+                346917,
+                346532,
+                347415,
+                347075,
+                346872,
+                347064,
+                346525,
+                346850,
+                347251,
+                347100,
+                346567,
+                346791,
+                347417,
+                347450,
+                346614,
+                346547
+            ],
+            "semantic_top_three": [
+                95493,
+                347237,
+                346755
+            ],
+            "reranked_top_three": [
+                346755,
+                347278,
+                346559
+            ],
+            "semantic_evaluation": {
+                "hit": 1,
+                "precision": 0.3333333333333333,
+                "recall": 1,
+                "reciprocal_rank": 1.0,
+                "rank": 1
+            },
+            "reranker_evaluation": {
+                "hit": 0,
+                "precision": 0,
+                "recall": 0,
+                "reciprocal_rank": 0,
+                "rank": null
+            },
+            "reranking_seconds": 6.835
+        },
+        {
+            "query_issue": 348088,
+            "expected_issue": 347791,
+            "candidate_ids": [
+                347791,
+                347317,
+                346500,
+                346701,
+                346490,
+                346628,
+                347321,
+                346788,
+                347175,
+                346888,
+                346743,
+                346833,
+                346962,
+                339363,
+                346878,
+                346513,
+                346689,
+                346663,
+                345884,
+                347224,
+                340983,
+                347207,
+                347427,
+                346735,
+                346589,
+                347049,
+                346565,
+                347494,
+                346861,
+                347001
+            ],
+            "semantic_top_three": [
+                347791,
+                347317,
+                346500
+            ],
+            "reranked_top_three": [
+                347317,
+                347427,
+                346500
+            ],
+            "semantic_evaluation": {
+                "hit": 1,
+                "precision": 0.3333333333333333,
+                "recall": 1,
+                "reciprocal_rank": 1.0,
+                "rank": 1
+            },
+            "reranker_evaluation": {
+                "hit": 0,
+                "precision": 0,
+                "recall": 0,
+                "reciprocal_rank": 0,
+                "rank": null
+            },
+            "reranking_seconds": 5.844
+        },
+        {
+            "query_issue": 348078,
+            "expected_issue": 347909,
+            "candidate_ids": [
+                347909,
+                346483,
+                347325,
+                346870,
+                346590,
+                346579,
+                345884,
+                346735,
+                340983,
+                346843,
+                346743,
+                347137,
+                346834,
+                346962,
+                347001,
+                346499,
+                346591,
+                346630,
+                347439,
+                341514,
+                347496,
+                347411,
+                346582,
+                346979,
+                346584,
+                347051,
+                347327,
+                346861,
+                347274,
+                347299
+            ],
+            "semantic_top_three": [
+                347909,
+                346483,
+                347325
+            ],
+            "reranked_top_three": [
+                346483,
+                347325,
+                347439
+            ],
+            "semantic_evaluation": {
+                "hit": 1,
+                "precision": 0.3333333333333333,
+                "recall": 1,
+                "reciprocal_rank": 1.0,
+                "rank": 1
+            },
+            "reranker_evaluation": {
+                "hit": 0,
+                "precision": 0,
+                "recall": 0,
+                "reciprocal_rank": 0,
+                "rank": null
+            },
+            "reranking_seconds": 2.349
+        },
+        {
+            "query_issue": 347885,
+            "expected_issue": 338433,
+            "candidate_ids": [
+                338433,
+                347328,
+                347329,
+                346701,
+                346895,
+                347390,
+                346863,
+                346975,
+                346565,
+                347099,
+                346554,
+                346562,
+                346511,
+                347338,
+                346490,
+                346576,
+                347415,
+                346605,
+                347098,
+                347290,
+                347407,
+                346877,
+                347417,
+                347425,
+                347121,
+                347428,
+                346896,
+                347791,
+                347430,
+                347376
+            ],
+            "semantic_top_three": [
+                338433,
+                347328,
+                347329
+            ],
+            "reranked_top_three": [
+                338433,
+                347328,
+                347329
+            ],
+            "semantic_evaluation": {
+                "hit": 1,
+                "precision": 0.3333333333333333,
+                "recall": 1,
+                "reciprocal_rank": 1.0,
+                "rank": 1
+            },
+            "reranker_evaluation": {
+                "hit": 1,
+                "precision": 0.3333333333333333,
+                "recall": 1,
+                "reciprocal_rank": 1.0,
+                "rank": 1
+            },
+            "reranking_seconds": 2.063
+        },
+        {
+            "query_issue": 347814,
+            "expected_issue": 339363,
+            "candidate_ids": [
+                346861,
+                339363,
+                347000,
+                347274,
+                346490,
+                346819,
+                346863,
+                346824,
+                346898,
+                347337,
+                347014,
+                346757,
+                346962,
+                346753,
+                346909,
+                346511,
+                347443,
+                346979,
+                346510,
+                347376,
+                346547,
+                347077,
+                346669,
+                346820,
+                347121,
+                346821,
+                347407,
+                347450,
+                346491,
+                347075
+            ],
+            "semantic_top_three": [
+                346861,
+                339363,
+                347000
+            ],
+            "reranked_top_three": [
+                346753,
+                346909,
+                346962
+            ],
+            "semantic_evaluation": {
+                "hit": 1,
+                "precision": 0.3333333333333333,
+                "recall": 1,
+                "reciprocal_rank": 0.5,
+                "rank": 2
+            },
+            "reranker_evaluation": {
+                "hit": 0,
+                "precision": 0,
+                "recall": 0,
+                "reciprocal_rank": 0,
+                "rank": null
+            },
+            "reranking_seconds": 2.334
+        },
+        {
+            "query_issue": 347724,
+            "expected_issue": 338433,
+            "candidate_ids": [
+                338433,
+                347328,
+                347329,
+                346701,
+                346895,
+                347390,
+                346863,
+                346975,
+                346565,
+                347099,
+                346554,
+                346562,
+                346511,
+                347338,
+                346490,
+                346576,
+                347415,
+                346605,
+                347098,
+                347290,
+                347407,
+                346877,
+                347417,
+                347425,
+                347121,
+                347428,
+                346896,
+                347430,
+                347376,
+                346700
+            ],
+            "semantic_top_three": [
+                338433,
+                347328,
+                347329
+            ],
+            "reranked_top_three": [
+                338433,
+                347328,
+                347329
+            ],
+            "semantic_evaluation": {
+                "hit": 1,
+                "precision": 0.3333333333333333,
+                "recall": 1,
+                "reciprocal_rank": 1.0,
+                "rank": 1
+            },
+            "reranker_evaluation": {
+                "hit": 1,
+                "precision": 0.3333333333333333,
+                "recall": 1,
+                "reciprocal_rank": 1.0,
+                "rank": 1
+            },
+            "reranking_seconds": 2.217
+        },
+        {
+            "query_issue": 347718,
+            "expected_issue": 344044,
+            "candidate_ids": [
+                344044,
+                346558,
+                347345,
+                347512,
+                347274,
+                346832,
+                347001,
+                346511,
+                346916,
+                347175,
+                347238,
+                346820,
+                346896,
+                347496,
+                346987,
+                346989,
+                346701,
+                346877,
+                346490,
+                346878,
+                346879,
+                346853,
+                346494,
+                347131,
+                346539,
+                346962,
+                347202,
+                346654,
+                346898,
+                346503
+            ],
+            "semantic_top_three": [
+                344044,
+                346558,
+                347345
+            ],
+            "reranked_top_three": [
+                346558,
+                347175,
+                344044
+            ],
+            "semantic_evaluation": {
+                "hit": 1,
+                "precision": 0.3333333333333333,
+                "recall": 1,
+                "reciprocal_rank": 1.0,
+                "rank": 1
+            },
+            "reranker_evaluation": {
+                "hit": 1,
+                "precision": 0.3333333333333333,
+                "recall": 1,
+                "reciprocal_rank": 0.3333333333333333,
+                "rank": 3
+            },
+            "reranking_seconds": 2.146
+        },
+        {
+            "query_issue": 347601,
+            "expected_issue": 346692,
+            "candidate_ids": [
+                346692,
+                346677,
+                347156,
+                346531,
+                346669,
+                346605,
+                346772,
+                346989,
+                346689,
+                347137,
+                346668,
+                346555,
+                346565,
+                347051,
+                346756,
+                347411,
+                346999,
+                346773,
+                347346,
+                347149,
+                346734,
+                347298,
+                346685,
+                346885,
+                346911,
+                346687,
+                346623,
+                346912,
+                347404,
+                347196
+            ],
+            "semantic_top_three": [
+                346692,
+                346677,
+                347156
+            ],
+            "reranked_top_three": [
+                346692,
+                346677,
+                346531
+            ],
+            "semantic_evaluation": {
+                "hit": 1,
+                "precision": 0.3333333333333333,
+                "recall": 1,
+                "reciprocal_rank": 1.0,
+                "rank": 1
+            },
+            "reranker_evaluation": {
+                "hit": 1,
+                "precision": 0.3333333333333333,
+                "recall": 1,
+                "reciprocal_rank": 1.0,
+                "rank": 1
+            },
+            "reranking_seconds": 5.504
+        },
+        {
+            "query_issue": 347579,
+            "expected_issue": 342919,
+            "candidate_ids": [
+                342919,
+                346824,
+                347433,
+                346755,
+                347451,
+                347210,
+                346608,
+                346614,
+                347305,
+                346941,
+                346525,
+                346739,
+                347416,
+                347075,
+                347237,
+                346512,
+                346722,
+                347026,
+                346821,
+                347017,
+                346790,
+                346848,
+                346747,
+                347114,
+                346899,
+                347015,
+                347016,
+                346861,
+                346863,
+                346792
+            ],
+            "semantic_top_three": [
+                342919,
+                346824,
+                347433
+            ],
+            "reranked_top_three": [
+                342919,
+                346824,
+                346614
+            ],
+            "semantic_evaluation": {
+                "hit": 1,
+                "precision": 0.3333333333333333,
+                "recall": 1,
+                "reciprocal_rank": 1.0,
+                "rank": 1
+            },
+            "reranker_evaluation": {
+                "hit": 1,
+                "precision": 0.3333333333333333,
+                "recall": 1,
+                "reciprocal_rank": 1.0,
+                "rank": 1
+            },
+            "reranking_seconds": 6.399
+        },
+        {
+            "query_issue": 347541,
+            "expected_issue": 338530,
+            "candidate_ids": [
+                338530,
+                347286,
+                346792,
+                346861,
+                346899,
+                347497,
+                346525,
+                347106,
+                346841,
+                346766,
+                346722,
+                347337,
+                346567,
+                347131,
+                347278,
+                346832,
+                347202,
+                347237,
+                347196,
+                346898,
+                347002,
+                347091,
+                346819,
+                346608,
+                347037,
+                346790,
+                346757,
+                347207,
+                347075,
+                346773
+            ],
+            "semantic_top_three": [
+                338530,
+                347286,
+                346792
+            ],
+            "reranked_top_three": [
+                338530,
+                347106,
+                346841
+            ],
+            "semantic_evaluation": {
+                "hit": 1,
+                "precision": 0.3333333333333333,
+                "recall": 1,
+                "reciprocal_rank": 1.0,
+                "rank": 1
+            },
+            "reranker_evaluation": {
+                "hit": 1,
+                "precision": 0.3333333333333333,
+                "recall": 1,
+                "reciprocal_rank": 1.0,
+                "rank": 1
+            },
+            "reranking_seconds": 6.584
+        }
+    ]
+}

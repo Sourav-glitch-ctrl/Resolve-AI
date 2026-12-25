@@ -1,0 +1,68 @@
+name: resolve-ai
+
+services:
+
+  backend:
+
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+
+    container_name: resolve-backend
+
+    restart: unless-stopped
+
+    env_file:
+      - ./.env.docker
+
+    expose:
+      - "8000"
+
+    volumes:
+      - resolve_model_cache:/app/model_cache
+
+    networks:
+      - resolve-network
+
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import urllib.request; urllib.request.urlopen('http://localhost:8000/health', timeout=5)"
+      interval: 15s
+      timeout: 10s
+      retries: 5
+      start_period: 120s
+
+
+  frontend:
+
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+
+    container_name: resolve-frontend
+
+    restart: unless-stopped
+
+    ports:
+      - "127.0.0.1:8080:80"
+
+    depends_on:
+      backend:
+        condition: service_healthy
+
+    networks:
+      - resolve-network
+
+
+volumes:
+
+  resolve_model_cache:
+
+
+networks:
+
+  resolve-network:
+    external: true

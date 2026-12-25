@@ -1,0 +1,26 @@
+{
+    "keyword": {
+        "queries": 30,
+        "hits": 18,
+        "hit_rate_at_3": 0.6,
+        "precision_at_3": 0.2,
+        "recall_at_3": 0.6,
+        "mrr_at_3": 0.5111
+    },
+    "semantic": {
+        "queries": 30,
+        "hits": 26,
+        "hit_rate_at_3": 0.8667,
+        "precision_at_3": 0.2889,
+        "recall_at_3": 0.8667,
+        "mrr_at_3": 0.8
+    },
+    "hybrid": {
+        "queries": 30,
+        "hits": 22,
+        "hit_rate_at_3": 0.7333,
+        "precision_at_3": 0.2444,
+        "recall_at_3": 0.7333,
+        "mrr_at_3": 0.6944
+    }
+}
